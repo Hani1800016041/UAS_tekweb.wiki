@@ -92,7 +92,7 @@
 
 ![24 (2)](https://user-images.githubusercontent.com/62321785/88686841-b4765000-d121-11ea-879d-707946f25a39.png)
 
-23. Selanjutnya membuat rest api dengan ci3 dengan dan database
+23. Selanjutnya membuat rest api dengan ci dengan dan database
     Dan databasenya sebagai berikut bisa menggunakkan mysql atau phpmyadmin dan jangan lupa menyalakan xampp
 
 ![26](https://user-images.githubusercontent.com/62321785/88686873-bb04c780-d121-11ea-9df2-9993a5ef14bd.png)
