@@ -88,21 +88,49 @@
 
 ![23 (2)](https://user-images.githubusercontent.com/62321785/88686835-b213f600-d121-11ea-88b6-8bdadf60b8a5.png)
 
-22. Apabila salah memasukkan username maka tidak akan berpindah ke halaman selanjutnya
+22. Apabila salah memasukkan username maka tidak akan berpindah ke halaman selanjutnya. Apabila username benar maka akan lanjut ke halaman berikutnya.
 
 ![24 (2)](https://user-images.githubusercontent.com/62321785/88686841-b4765000-d121-11ea-879d-707946f25a39.png)
 
+23. Selanjutnya membuat rest api dengan ci3 dengan dan database
+    Dan databasenya sebagai berikut bisa menggunakkan mysql atau phpmyadmin dan jangan lupa menyalakan xampp
 
-![25 (2)](https://user-images.githubusercontent.com/62321785/88686865-b9d39a80-d121-11ea-80bb-044907907066.png)
 ![26](https://user-images.githubusercontent.com/62321785/88686873-bb04c780-d121-11ea-9df2-9993a5ef14bd.png)
+
+24. Setelah mendownload kemudian pindahkan ke htdocs dan ubah menjadi nama rest-api
+
 ![27](https://user-images.githubusercontent.com/62321785/88686883-bd672180-d121-11ea-94e8-df24679de60b.png)
+
+25. Setelah itu pada rest-api, pada database.php ubah menjadi seperti berikut
+
 ![28](https://user-images.githubusercontent.com/62321785/88686893-bfc97b80-d121-11ea-8535-6f5051f81764.png)
+
+26. Kemudian pada autoload.php ubah bagian model menjadi seperti berikut
+
 ![29](https://user-images.githubusercontent.com/62321785/88686902-c35d0280-d121-11ea-91c6-786460c46f0a.png)
+
+27. Selanjutnya membuat file api.php pada controllers dan isikan kode sebagai berikut
+
 ![30](https://user-images.githubusercontent.com/62321785/88686914-c5bf5c80-d121-11ea-9cf9-378d85960bbe.png)
 ![31](https://user-images.githubusercontent.com/62321785/88686930-cbb53d80-d121-11ea-8719-8781f3918f2a.png)
+
+28. Setelah itu jalankan pada browser dengan menambahkan alamat . setelah tadi proses login berhasil
+
 ![32 (2)](https://user-images.githubusercontent.com/62321785/88686939-d1128800-d121-11ea-8973-5ca072e68929.jpg)
+
+29. Maka hasilnya akan seperti berikut dapat membuka detail, melakukan edit dan hapus data.
+
 ![33 (2)](https://user-images.githubusercontent.com/62321785/88686945-d374e200-d121-11ea-880c-bdd102721e43.png)
+
+30. Kemudian hasil detail.
+
 ![34 (2)](https://user-images.githubusercontent.com/62321785/88686949-d4a60f00-d121-11ea-964e-f95c12488430.png)
+
+31. Hasil edit.
+
 ![35 (2)](https://user-images.githubusercontent.com/62321785/88686959-d66fd280-d121-11ea-9c68-6c0266ebf45a.png)
+
+32. Hasil hapus.
+
 ![36 (2)](https://user-images.githubusercontent.com/62321785/88686963-d7a0ff80-d121-11ea-8616-f631d5a66e58.png)
 
